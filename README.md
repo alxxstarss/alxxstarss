@@ -17,6 +17,7 @@ I'm a computer science student currently pursuing an engineering degree in **Cyb
 * **PHP**
 * **SQL / Oracle**
 * **Bash / Linux**
+* **Assembly68k**
 
 
 🚀 **What I'm currently working on**
